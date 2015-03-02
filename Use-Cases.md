@@ -1,5 +1,3 @@
-# Use Scenarios
-
 ## Electronics Geeks
 Build it for fun and share the experience with friends.
 
