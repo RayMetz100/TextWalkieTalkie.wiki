@@ -9,3 +9,5 @@ Very High Level Concept
 * Cheap.  Around $100 each for hardware.  Similar to a cell phone.
 * Build your own, Do it yourself
 * Open-source hardware and software. Free instructions on the web, commodity hardware.
+[[Use Cases]]
+[[Radio Bands]]
