@@ -10,3 +10,5 @@ Since its open-source and open-design hardware, the radio component can be modif
 <tr><td>2.4 GHz   </td><td>   </td><td></td><td></td></tr>
 <tr><td>VHF       </td><td>   </td><td></td><td></td></tr>
 </table>
+
+<href>http://upload.wikimedia.org/wikipedia/commons/d/df/United_States_Frequency_Allocations_Chart_2011_-_The_Radio_Spectrum.pdf</href>
