@@ -13,4 +13,5 @@ Some places in the world don’t have Internet access on purpose.  Governments, 
 * The user could decide when it’s safe to press Send to send multiple texts at once.  This means they could receive and compose safely at home, but transmit their 10 messages in 2 seconds covertly and anonymously from a crowded city market.  The Government can’t track down who sent messages that short, but can track cell signals.  No device or user address would be present on the signal that could be tracked.
 * The public received texts could be repeated to other users in the same 2 second transmit cycle, creating a mini-internet like experience.  If multiple people were transmitting 2 second messages in a crowded market for instance and moving, it would be impossible to find and stop them from doing so.
 * Cheap radios like this could be purchased or built by non-profit support groups and smuggled into unauthorized territory.
+* In this mode, the unauthorized radio component may have user selectable frequency, modulation, power, or encryption.  To avoid government denial of service, it could have band hopping or users could choose to double-use existing necessary approved bands.
 
