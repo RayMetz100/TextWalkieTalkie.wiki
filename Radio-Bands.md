@@ -3,7 +3,9 @@ Since its open-source and open-design hardware, the radio component can be modif
 ### US Legal Bands 
 <table>
 <tr><td>Band</td><td>Description/Notes</td></tr>
-<tr><td>27 MHz</td><td></td></tr>
+<tr><td>27MHz FCC Bandplan</td><td>40CH CB Radio, </td></tr>
+<tr><td>FRS</td><td></td></tr>
+<tr><td>GMRS</td><td></td></tr>
 <tr><td>72 MHz</td><td></td></tr>
 <tr><td>2.4 GHz</td><td></td></tr>
 <tr><td>VHF</td><td></td></tr>
