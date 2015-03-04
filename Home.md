@@ -13,4 +13,5 @@ Welcome to the TextWalkieTalkie wiki!
 ## Links
 * [[Use Cases]]
 * [[High Level Tech Design]]
+* [[Testing]]
 * [[Radio Bands]]
