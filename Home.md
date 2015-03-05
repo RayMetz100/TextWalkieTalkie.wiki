@@ -1,6 +1,6 @@
 Welcome to the TextWalkieTalkie wiki!
 
-## High Level Concept
+# High Level Concept
 * Text only walkie-talkie radio
 * Similar to texting on cell phone: Handheld, Keyboard and screen, battery operated
 * Short 64 char text messages (adjustable limit)
