@@ -12,6 +12,7 @@ Welcome to the TextWalkieTalkie wiki!
 
 ### Links
 * [[Use Cases]]
+* [[Project Planning]]
 * [[High Level Tech Design]]
 * [[Testing]]
 * [[Radio Bands]]
