@@ -10,7 +10,7 @@ User will type Linux batch script to send.  File will be sent out serial port to
 
 Need to think up a Event system to receive messages.  Antenna board through serial port could notify Linux it has a message to write.  Need real-time text message receive mode.
 
-Need way for user to wait for messages while they are composing.  Likely Two Windows.
+Need way for user to wait for messages while they are composing.  Likely two Windows.
 
 ## screen
 Need to catalog cheap mini raspberry Pi display options.  Minimum suitable for cell phone style texting.
