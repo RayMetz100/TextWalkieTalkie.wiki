@@ -1,7 +1,7 @@
 ### Resources
-Ray Metz, part time
-Cash: ~$100 per month.  Balance $50
-Hardware:  Arduino Uno One x2
+* Team Members: Ray Metz, part time
+* Cash: ~$100 per month.  Balance $50
+* Hardware:  Arduino Uno One x2
 
 ### Project Plan
 Easy Starting Tasks:
