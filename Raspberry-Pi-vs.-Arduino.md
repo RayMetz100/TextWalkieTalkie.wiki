@@ -1,5 +1,5 @@
 ## Raspberry Pi
-Raspberry Pi because it has a built in screen buffer and interface, built in keyboard interface, built in storage(Linux file system) and built in Serial Interface for the antenna.
+Raspberry Pi has a built in screen buffer and interface, built in keyboard interface, built in storage(Linux file system) and built in Serial Interface for the antenna board.
 
 Raspberry Pi 1 Model A+ costs $27.50 shipped with tax on eBay
 A newer ARM Cortex A5 processor costs about $20 each.
