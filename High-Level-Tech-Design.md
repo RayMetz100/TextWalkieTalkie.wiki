@@ -1,19 +1,26 @@
 ## database
-* Need to make data structures that can hold messages.
-* Need methods to store and retrieve messages.
+To Start, the Linux filesystem will be the database.  Outgoing texts will be stored as .txt files in an Outbox folder.  An Incoming folder will store messages received by the antenna board.
+
+In the future, a database may be used rather than the file system for multiple columns and indexing.
 
 ## user interface
-* Need buttons to call store and transmit methods
+User will type Linux batch script to send.  File will be sent out serial port to antenna board.  Antenna board will power on transmitter, send, and power off.
+
+Need to think up a Event system to receive messages.  Antenna board through serial port could notify Linux it has a message to write.  Need real-time text message receive mode.
 
 ## screen
-* Need visual display of messages and input
+Need to catalog cheap mini raspberry Pi display options.  Minimum suitable for cell phone style texting.
 
 ## keyboard
-* Need physical character set input
+* Need to catalog cheap Raspberry Pi keyboard suitable for cell phone style texting.  Touch may be too expensive.  Is USB the only practical interface?
+
+Need to consider international keyboard availability or remapping by printing on keys.
 
 ## transmitter
 * Need radio module and antenna
 * Needs to support send and receive
+* Is serial the correct interface?
+* Would Arduino help here?
 
 ## battery
 * Provide power
