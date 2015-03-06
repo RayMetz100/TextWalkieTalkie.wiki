@@ -13,16 +13,20 @@ Need to think up a Event system to receive messages.  Antenna board through seri
 Need way for user to wait for messages while they are composing.  Likely two Windows.
 
 ## screen
-Need to catalog cheap mini raspberry Pi display options.  Minimum suitable for cell phone style texting.
+* End goal is portable cell phone style texting.
+* 1.8 inch 160x128 pixel display is easily available for less than $5 <href>http://www.ebay.com/sch/i.html?_nkw=1.8+128+160</href>
+* Prototype with standard HDMI monitor from Raspberry Pi.
 
 ## keyboard
-* Need to catalog cheap Raspberry Pi keyboard suitable for cell phone style texting.  Touch may be too expensive.  Is USB the only practical interface?
-
-Need to consider international keyboard availability or remapping by printing on keys.
+* So far I haven't found a micro keyboard for less than $5.  Need help or more time.
+* Could use multi press like the old cell phone texting from the number pad.  Want to avoid that.
+* Maybe I can reuse keyboards from old cell phones?
+* Need to consider international keyboard availability or remapping by printing on keys.
 
 ## transmitter
 * Need radio module and antenna
 * Needs to support send and receive
+* Ordered 2x handheld FRS radios to hack.  Only $8 for the pair.
 * Is serial the correct interface?
 * Would Arduino help here?
 
