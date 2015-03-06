@@ -4,7 +4,7 @@
 * Hardware:  Raspberry Pi 1 model A+, Arduino Uno One x2, FRS Radio x2
 
 ### Project Plan
-1. <Research Tasks>
+1. [[Research Tasks]]
 1. Radio communication prototype
 1. Portable prototype and radio tuning
 1. Packaging and Costing
