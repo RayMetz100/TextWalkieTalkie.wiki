@@ -1,9 +1,15 @@
 ### Resources
 * Team Members: Ray Metz, part time
 * Cash: ~$100 per month.  Balance $50
-* Hardware:  Raspberry Pi 1 model A+, Arduino Uno One x2
+* Hardware:  Raspberry Pi 1 model A+, Arduino Uno One x2, FRS Radio x2
 
 ### Project Plan
+1. Research Tasks
+1. Radio communication prototype
+1. Portable prototype and radio tuning
+1. Packaging and Costing
+1. Production
+
 Easy Starting Tasks:
 * Research and order Raspberry Pi boot flash
 * Research and order HDMI monitor for development. (check into cheap small monitors for walkie-talkie too)
