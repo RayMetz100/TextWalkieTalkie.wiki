@@ -11,9 +11,9 @@ Welcome to the TextWalkieTalkie wiki!
 * Open-source hardware and software. Free instructions on the web, commodity hardware.
 
 ### Links
+* [Technical Diagram](https://raw.githubusercontent.com/RayMetz100/TextWalkieTalkie/master/TextRadioDiagram.JPG)
 * [[Use Cases]]
 * [[Project Planning]]
-* [Tech Diagram](https://raw.githubusercontent.com/RayMetz100/TextWalkieTalkie/master/TextRadioDiagram.JPG)
 * [[High Level Tech Design]]
 * [[Testing]]
 * [[Radio Bands]]
