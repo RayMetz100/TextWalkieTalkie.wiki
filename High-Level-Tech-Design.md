@@ -1,19 +1,37 @@
 # Diagram
 [Technical Diagram](https://raw.githubusercontent.com/RayMetz100/TextWalkieTalkie/master/TextRadioDiagram.JPG)
 
-## Keyboard hardware
+## Keyboard
+### Keyboard hardware
 * So far I haven't found a micro keyboard for less than $5.  Need help or more time.
 * Could use multi press like the old cell phone texting from the number pad.  Want to avoid that.
 * Maybe I can reuse keyboards from old cell phones?
 * Need to consider international keyboard availability or remapping by printing on keys.
 
-## Keyboard input interface
+## Transmitter computer board
+### Keyboard input interface
 * physical connections to board
 * data structures to store single message input
 * Software event model to receive and store input
 * Event model to receive and process Send button press
 * (later add features to display input as it's typed)
 * (later add features to queue up multiple messages without sending immediately)
+
+### Computer board, Serial output
+* Design and prototype physical serial connection
+* Design simple serial message. 8N1?
+* Create software method that reads from input data structures and creates serial message
+* Test that calling method puts correct serial message on wire.
+
+## Transmitter radio board
+### Serial Input
+* Design and prototype physical serial connection
+
+### serial to analog converter?
+
+### transmitter radio circuit
+
+### antenna
 
 ## database
 To Start, the Linux filesystem will be the database.  Outgoing texts will be stored as .txt files in an Outbox folder.  An Incoming folder will store messages received by the antenna board.
