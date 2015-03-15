@@ -1,3 +1,20 @@
+# Diagram
+[Technical Diagram](https://raw.githubusercontent.com/RayMetz100/TextWalkieTalkie/master/TextRadioDiagram.JPG)
+
+## Keyboard hardware
+* So far I haven't found a micro keyboard for less than $5.  Need help or more time.
+* Could use multi press like the old cell phone texting from the number pad.  Want to avoid that.
+* Maybe I can reuse keyboards from old cell phones?
+* Need to consider international keyboard availability or remapping by printing on keys.
+
+## Keyboard input interface
+* physical connections to board
+* data structures to store single message input
+* Software event model to receive and store input
+* Event model to receive and process Send button press
+* (later add features to display input as it's typed)
+* (later add features to queue up multiple messages without sending immediately)
+
 ## database
 To Start, the Linux filesystem will be the database.  Outgoing texts will be stored as .txt files in an Outbox folder.  An Incoming folder will store messages received by the antenna board.
 
@@ -16,12 +33,6 @@ Need way for user to wait for messages while they are composing.  Likely two Win
 * End goal is portable cell phone style texting.
 * 1.8 inch 160x128 pixel display is easily available for less than $5 <href>http://www.ebay.com/sch/i.html?_nkw=1.8+128+160</href>
 * Prototype with standard HDMI monitor from Raspberry Pi.
-
-## keyboard
-* So far I haven't found a micro keyboard for less than $5.  Need help or more time.
-* Could use multi press like the old cell phone texting from the number pad.  Want to avoid that.
-* Maybe I can reuse keyboards from old cell phones?
-* Need to consider international keyboard availability or remapping by printing on keys.
 
 ## transmitter
 * Need radio module and antenna
