@@ -13,6 +13,7 @@ Welcome to the TextWalkieTalkie wiki!
 ### Links
 * [[Use Cases]]
 * [[Project Planning]]
+* [Tech Diagram](https://raw.githubusercontent.com/RayMetz100/TextWalkieTalkie/master/TextRadioDiagram.JPG)
 * [[High Level Tech Design]]
 * [[Testing]]
 * [[Radio Bands]]
