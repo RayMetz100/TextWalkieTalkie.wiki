@@ -38,12 +38,19 @@
 ### receiver radio circuit
 ### power supply
 ### analog to serial converter?
-### Serial Output
+### Serial output
 * Design and prototype physical serial connection
 
 ## Receiver computer board
+### Serial input
+* Design and prototype physical serial connection
+* Design simple serial message. 8N1?
+* Design Data structures to hold received message
+* Create software method that reads from input data structures and creates serial message
+* Test that calling method puts correct serial message on wire.
 
-## database
+
+### database
 To Start, the Linux filesystem will be the database.  Outgoing texts will be stored as .txt files in an Outbox folder.  An Incoming folder will store messages received by the antenna board.
 
 In the future, a database may be used rather than the file system for multiple columns, indexing, filtering, sorting, timestamps.
@@ -57,17 +64,15 @@ Need to think up a Event system to receive messages.  Antenna board through seri
 
 Need way for user to wait for messages while they are composing.  Likely two Windows.
 
+
 ## screen
 * End goal is portable cell phone style texting.
 * 1.8 inch 160x128 pixel display is easily available for less than $5 <href>http://www.ebay.com/sch/i.html?_nkw=1.8+128+160</href>
 * Prototype with standard HDMI monitor from Raspberry Pi.
 
-## transmitter
-* Need radio module and antenna
-* Needs to support send and receive
-* Ordered 2x handheld FRS radios to hack.  Only $8 for the pair.
-* Is serial the correct interface?
-* Would Arduino help here?
+
+
+
 
 ## battery
 * Provide power
