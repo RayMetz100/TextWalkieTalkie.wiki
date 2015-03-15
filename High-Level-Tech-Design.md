@@ -33,6 +33,16 @@
 
 ### antenna
 
+## Receiver radio board
+### antenna
+### receiver radio circuit
+### power supply
+### analog to serial converter?
+### Serial Output
+* Design and prototype physical serial connection
+
+## Receiver computer board
+
 ## database
 To Start, the Linux filesystem will be the database.  Outgoing texts will be stored as .txt files in an Outbox folder.  An Incoming folder will store messages received by the antenna board.
 
