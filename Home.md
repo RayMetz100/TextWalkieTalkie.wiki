@@ -6,7 +6,7 @@ Welcome to the TextWalkieTalkie wiki!
 * Short 64 char text messages (adjustable limit)
 * Short range. Not compatible with Internet or cell providers
 * No security, similar to public Walkie-Talkie band.  No device ID, no registration, no user ID, no username
-* Cheap.  Around $100 each for hardware.  Similar to a cell phone.
+* Less then $50 each for hardware. (Keyboard may be the most expensive part)
 * Build your own, Do it yourself
 * Open-source hardware and software. Free instructions on the web, commodity hardware.
 
