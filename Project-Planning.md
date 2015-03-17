@@ -4,6 +4,7 @@
 * Hardware:  Raspberry Pi 1 model A+, Arduino Uno One x2, FRS Radio x2
 
 ### Project Plan
+1. Design Transmitter and Receiver boards first.  Use Windows 8 laptop as computer boards, keyboard and display.  Interface from laptop to TxRx boards will be 2x serial ports.
 1. [[Research Tasks]]
 1. Radio communication prototype.<br />-Send and receive a text message across radio waves in a lab
 1. Portable prototype and radio tuning.<br />-Have a text conversation outdoors or through walls on battery.<br />-Iterate and redesign down to cell phone size package and cheap components.<br />-Consider Arduino here.
