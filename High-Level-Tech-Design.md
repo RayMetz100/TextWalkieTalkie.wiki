@@ -40,6 +40,7 @@ If using Raspberry Pi a basic user interface could be creating .txt files with e
 ### antenna
 
 ## Receiver radio board
+[[Technical Detail / Design|Receiver Radio Board]]
 ### antenna
 ### receiver radio circuit
 ### power supply
