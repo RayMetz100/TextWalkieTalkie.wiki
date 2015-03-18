@@ -27,6 +27,8 @@ If using Raspberry Pi a basic user interface could be creating .txt files with e
 * Test that calling method puts correct serial message on wire.
 
 ## Transmitter radio board
+[[Technical Detail / Design|Transmitter Radio Board]]
+
 ### Serial Input
 * Design and prototype physical serial connection
 * Antenna board will power on transmitter, send, and power off in a second or two.
