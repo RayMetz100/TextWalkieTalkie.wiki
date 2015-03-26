@@ -1,7 +1,7 @@
 ## Arm Cortex M0+
-This is my target platform for now.
 [Freescale Freedom Development Platform](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-KL05Z)
 
+This is my target platform for now.  I like the low power, cost, and tiny 4KB RAM memory footprint.  It doesn't run Linux.  The chips sell for around $2 and are more powerful than Arduino.  M0+ goes up to 32KB SRAM.  M3s and M4s can handle much more memory if needed.
 
 ## Raspberry Pi
 Raspberry Pi has a built in screen buffer and interface, built in keyboard interface, built in storage(Linux file system) and built in Serial Interface for the antenna board.
