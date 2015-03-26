@@ -1,3 +1,8 @@
+## Arm Cortex M0+
+This is my target platform for now.
+[Freescale Freedom Development Platform](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-KL05Z)
+
+
 ## Raspberry Pi
 Raspberry Pi has a built in screen buffer and interface, built in keyboard interface, built in storage(Linux file system) and built in Serial Interface for the antenna board.
 
