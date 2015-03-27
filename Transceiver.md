@@ -1,4 +1,4 @@
-The Transceiver IC accepts a digital serial input and has a high sensitivity input and high current output to the antenna network.
+The Transceiver IC is a tiny 20 pin chip that accepts digital serial input/output from our [[microcontroller]] and has a high sensitivity input and high current output to the antenna network.
 
 ## Transceiver IC
 I've narrowed it down to two options so far.  I'm not sure if signals from different vendors are compatible with each other.  I need to buy at least two development boards.
