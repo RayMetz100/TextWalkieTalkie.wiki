@@ -12,7 +12,7 @@ CC1101, chip only is $5, [buy link](http://www.digikey.com/product-search/en?k=C
 
 CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=CC110L)
 
-915MHz Development board including 10-50? meter range antenna is $35, (http://www.digikey.com/product-detail/en/A1101R09A-EM1/1173-1009-ND/3069131)
+915MHz Development board including 10-50? meter range antenna is $35, [buy link](http://www.digikey.com/product-detail/en/A1101R09A-EM1/1173-1009-ND/3069131)
 
 ### [Silicon Labs](http://www.silabs.com/products/wireless/Pages/default.aspx)
 cheaper, faster, higher power +20dBm
