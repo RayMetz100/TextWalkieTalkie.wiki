@@ -5,7 +5,7 @@ I've narrowed it down to two options so far.  I'm not sure if signals from diffe
 
 Long term, the end person who's building their kit could choose from multiple transceiver options themselves.  Different countries have different regulations or no regulations on frequency and power.
 
-### Texas Instruments
+### [Texas Instruments](http://www.ti.com/lsds/ti/wireless_connectivity/simplelink/smart_rf_transceivers/overview.page)
 TI chips are more expensive and lower power, +12dBm.
 
 CC1101, chip only is $5, [buy link](http://www.digikey.com/product-search/en?k=CC1101)
