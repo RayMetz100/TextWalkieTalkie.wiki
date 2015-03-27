@@ -18,3 +18,5 @@ CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=C
 cheaper, faster, higher power +20dBm
 
 Si4463, $3 each, [buy link](http://www.digikey.com/product-search/en?k=si4463)
+
+915MHz Dev board, $50 (out of stock, long wait), [buy link](http://www.digikey.com/product-detail/en/4463-PCE20C915-EK/336-2494-ND/4147219)
