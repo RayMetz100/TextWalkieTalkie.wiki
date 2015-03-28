@@ -12,7 +12,7 @@ cheaper, faster, higher power +20dBm
 
 Si4463, $3 each, [IC only buy link](http://www.digikey.com/product-search/en?k=si4463), [Data Sheet](http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4463-61-60-C.pdf)
 
-Official manufacturer dev board, 915MHz, $50 (out of stock, long wait), [buy link](http://www.digikey.com/product-detail/en/4463-PCE20C915-EK/336-2494-ND/4147219). Also need to purchase antenna separately with this dev board. 2 dev boards and antennas would cost almost $200 with tax, shipping.  Going with TI+Anaren for now.
+Official manufacturer dev board, 915MHz, $50 (out of stock, long wait), [buy link](http://www.digikey.com/product-detail/en/4463-PCE20C915-EK/336-2494-ND/4147219). Also need to purchase antenna separately with this dev board. 2 dev boards and antennas would cost almost $200 with tax, shipping.  Going with [$4 dev boards on eBay](http://www.ebay.com/sch/i.html?_nkw=si4463) for now.
 
 ### [Texas Instruments](http://www.ti.com/lsds/ti/wireless_connectivity/simplelink/smart_rf_transceivers/overview.page)
 TI chips are more expensive and lower power, +12dBm.
