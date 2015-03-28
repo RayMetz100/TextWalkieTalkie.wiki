@@ -1,5 +1,7 @@
 The Transceiver IC is a tiny 20 pin chip that accepts digital serial input/output from our [[microcontroller]] and has a high sensitivity input and high current output to the antenna network.
 
+Rather than buying expensive development boards from the manufacturer, I purchased cheap [$4 dev boards on eBay](http://www.ebay.com/sch/i.html?_nkw=si4463).  I have three SI4463 boards now and I'm not sure how to test if they work yet.  Mine has 10 tiny 
+
 ## Transceiver IC
 I've narrowed it down to two options so far.  I'm not sure if signals from different vendors are compatible with each other.  I need to buy at least two development boards.
 
