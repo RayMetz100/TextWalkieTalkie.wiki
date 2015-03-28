@@ -1,7 +1,7 @@
 ### Resources
 * Team Members: Ray Metz, part time
 * Cash: ~$100 per month.  Balance $50
-* Hardware:  Si4463 transceivers x3, USB serial interface x1, Raspberry Pi 1 model A+, Arduino Uno One x2
+* Hardware:  Si4463 transceivers x3, FT232R UART USB serial interface x1, Raspberry Pi 1 model A+, Arduino Uno One x2
 
 ### Project Plan
 1. Practice interface to 4463 transceiver boards.  Use Windows 8 laptop as microcontroller, keyboard and display.  Interface from laptop to TxRx boards will be 2x serial ports.
