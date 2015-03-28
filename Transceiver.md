@@ -7,6 +7,13 @@ I've narrowed it down to two options so far.  I'm not sure if signals from diffe
 
 Long term, the end person who's building their kit could choose from multiple transceiver options themselves.  Different countries have different regulations or no regulations on frequency and power.
 
+### [Silicon Labs](http://www.silabs.com/products/wireless/Pages/default.aspx)
+cheaper, faster, higher power +20dBm
+
+Si4463, $3 each, [buy link](http://www.digikey.com/product-search/en?k=si4463)
+
+915MHz Dev board, $50 (out of stock, long wait), [buy link](http://www.digikey.com/product-detail/en/4463-PCE20C915-EK/336-2494-ND/4147219). Also need to purchase antenna separately with this dev board. 2 dev boards and antennas would cost almost $200 with tax, shipping.  Going with TI+Anaren for now.
+
 ### [Texas Instruments](http://www.ti.com/lsds/ti/wireless_connectivity/simplelink/smart_rf_transceivers/overview.page)
 TI chips are more expensive and lower power, +12dBm.
 
@@ -15,10 +22,3 @@ CC1101, chip only is $5, [buy link](http://www.digikey.com/product-search/en?k=C
 CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=CC110L)
 
 [Anaren](https://www.anaren.com/) 915MHz Development board including 10-50? meter range antenna is $35, [buy link](http://www.digikey.com/product-detail/en/A1101R09A-EM1/1173-1009-ND/3069131)
-
-### [Silicon Labs](http://www.silabs.com/products/wireless/Pages/default.aspx)
-cheaper, faster, higher power +20dBm
-
-Si4463, $3 each, [buy link](http://www.digikey.com/product-search/en?k=si4463)
-
-915MHz Dev board, $50 (out of stock, long wait), [buy link](http://www.digikey.com/product-detail/en/4463-PCE20C915-EK/336-2494-ND/4147219). Also need to purchase antenna separately with this dev board. 2 dev boards and antennas would cost almost $200 with tax, shipping.  Going with TI+Anaren for now.
