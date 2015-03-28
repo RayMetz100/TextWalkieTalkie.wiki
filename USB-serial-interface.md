@@ -1,4 +1,5 @@
-Right now I have 1x FT232R UART USB serial interface plugged into my laptop and the other end wired to a breadboard.  
+I have one [FT232RL UART USB serial interface](http://www.ftdichip.com/Products/Cables/USBTTLSerial.htm) plugged into my laptop and the other end wired to a breadboard.  I have another coming in the mail.  They cost about $7 on eBay
+
 Tasks:
 * I'm not sure if I have the 5V or 3.3V version.  I need to learn how to find out.
 * I see COM4 in Windows 8 device manager when I plug it in.  Need to learn how to test it.
