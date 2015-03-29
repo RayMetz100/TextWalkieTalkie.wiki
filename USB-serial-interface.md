@@ -7,7 +7,7 @@ Tasks:
 ## Reference
 * 6 pins total
 * Black pin 1 is Ground
-* Red pin 3 is +5V on both 5V and 3.3V versions, 75mA max
+* Red pin 3 is +5V, 75mA max. (on both 5V and 3.3V versions)
 * CTS Clear to send control input
 * TXD Transmit Async data 4.1V(5V), 2.8V(3.3V)
 * RXD Receive Async data 1.2V
