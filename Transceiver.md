@@ -24,7 +24,7 @@ CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=C
 [Anaren](https://www.anaren.com/) 915MHz Development board including 10-50? meter range antenna is $35, [buy link](http://www.digikey.com/product-detail/en/A1101R09A-EM1/1173-1009-ND/3069131)
 
 ## Power
-The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try and use a 5V output from my laptop serial output and a [[Buck Converter power supply]]
+The transceiver chip is powered by 3.3V, 20mA Rx, 108mA Tx.  For now I'll usr my laptop USB port power, converted to 3.3V with a $1.25 buck converter.  See [[Power Supply]].
 
 ## SI4463 Pins
 * 1 GND, ground
