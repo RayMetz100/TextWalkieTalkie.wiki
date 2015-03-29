@@ -30,15 +30,16 @@ The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try an
 * 1 GND, ground
 * 2 SDN, shutdown pin. normally 0V when TRX is operating. If/while it's held high, the chip shuts down.
 * 3 GPIO3
-* 4 NSEL nSEL
-* 5 SDI
+* 4 nSEL, Serial Interface Select Input
+* 5 SDI, Serial Data Input
 * 6 SDO
-* 7 SCLK
-* 8 NIRQ nIRQ
+* 7 SCLK, Serial Clock Input
+* 8 nIRQ, when the 4463 has in interrupt event, this pin goes low so a microcontroller can detect the event.
 * 9 GPIO1
 * 10 VCC 3.3V, 60-108mA
 
-
+## SPI Serial Peripheral Interface
+The 4 pins that make up SPI are nSEL, SDI, SDO, and SCLK, the 4-line serial data bus.
 
 ## Antenna Network
 The transceiver chip outputs a powerful signal and also receives on the same antenna.  You can't just plug the antenna directly into the IC pin.  You need several capacitors and inductors with just the right values to match your selected frequency and antenna.  The manufacturer has a list of recommended part values or you can calculate it yourself.  The dev boards already have these parts on it and often have antennas or adapters too.
