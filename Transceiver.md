@@ -27,16 +27,16 @@ CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=C
 The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try and use the 5V
 
 ## Pins
-* 1 gnd
+* 1 GND, ground
 * 2 SDN
-* 3 SPI03
-* 4 NSEL
+* 3 GPI03
+* 4 NSEL nSEL
 * 5 SDI
 * 6 SDO
 * 7 SCLK
-* 8 NIRQ
+* 8 NIRQ nIRQ
 * 9 GPIO1
-* 10 VCC
+* 10 VCC 3.3V, 60-108mA
 
 
 
