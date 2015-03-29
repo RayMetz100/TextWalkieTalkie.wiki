@@ -38,7 +38,7 @@ The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try an
 * 9 GPIO1
 * 10 VCC 3.3V, 60-108mA
 
-## SPI Serial Peripheral Interface
+## [SPI Serial Peripheral Interface](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus)
 The 4 pins that make up SPI are nSEL, SDI, SDO, and SCLK, the 4-line serial data bus.
 
 ## Antenna Network
