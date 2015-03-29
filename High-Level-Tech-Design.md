@@ -27,7 +27,7 @@ If using Raspberry Pi a basic user interface could be creating .txt files with e
 * Test that calling method puts correct serial message on wire.
 
 ## Transmitter radio board
-[[Technical Detail / Design|Transmitter Radio Board]]
+[[Technical Detail / Design|Transceiver]]
 
 ### Serial Input
 * Design and prototype physical serial connection
@@ -40,7 +40,7 @@ If using Raspberry Pi a basic user interface could be creating .txt files with e
 ### antenna
 
 ## Receiver radio board
-[[Technical Detail / Design|Receiver Radio Board]]
+[[Technical Detail / Design|Transceiver]]
 ### antenna
 ### receiver radio circuit
 ### power supply
