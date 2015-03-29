@@ -24,7 +24,7 @@ CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=C
 [Anaren](https://www.anaren.com/) 915MHz Development board including 10-50? meter range antenna is $35, [buy link](http://www.digikey.com/product-detail/en/A1101R09A-EM1/1173-1009-ND/3069131)
 
 ## Power
-The transceiver chip is powered by 
+The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try and use the 5V 
 
 ## Antenna Network
 The transceiver chip outputs a powerful signal and also receives on the same antenna.  You can't just plug the antenna directly into the IC pin.  You need several capacitors and inductors with just the right values to match your selected frequency and antenna.  The manufacturer has a list of recommended part values or you can calculate it yourself.  The dev boards already have these parts on it and often have antennas or adapters too.
