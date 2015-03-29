@@ -29,7 +29,7 @@ The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try an
 ## Pins
 * 1 GND, ground
 * 2 SDN
-* 3 GPI03
+* 3 GPIO3
 * 4 NSEL nSEL
 * 5 SDI
 * 6 SDO
