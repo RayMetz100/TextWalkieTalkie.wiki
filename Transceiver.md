@@ -26,9 +26,9 @@ CC110L, chip only is $4, [buy link](http://www.digikey.com/product-search/en?k=C
 ## Power
 The transceiver chip is powered by 3.3V, 60-108mA.  For now, I'm going to try and use the 5V
 
-## Pins
+## SI4463 Pins
 * 1 GND, ground
-* 2 SDN
+* 2 SDN, shutdown pin. normally 0V when TRX is operating. If/while it's held high, the chip shuts down.
 * 3 GPIO3
 * 4 NSEL nSEL
 * 5 SDI
