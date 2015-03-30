@@ -8,7 +8,7 @@
 * Need to consider international keyboard availability or remapping by printing on keys.
 * Need to research cell phone size keyboard interfaces.
 
-## Transmitter computer board
+## Computer board, transmitter side
 ### Keyboard input interface
 * physical connections to board
 * data structures to store single message input
@@ -18,10 +18,10 @@
 * (later add features to queue up multiple messages without sending immediately)
 
 ### basic user interface
-If using Raspberry Pi a basic user interface could be creating .txt files with echo Hello World>Outbox/TextMessage1.txt
+If using Raspberry Pi or Win8 laptop, a basic user interface could be creating .txt files with echo Hello World>Outbox/TextMessage1.txt
 
 ### Serial output
-* Will use 4 wire SPI interface
+* Will use 4 wire [[SPI]] interface
 * Design and prototype physical serial connection
 * Design simple serial message. 8N1?
 * Create software method that reads from input data structures and creates serial message
