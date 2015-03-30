@@ -4,7 +4,9 @@ For now, i'm using my laptop as cpu, screen, and keyboard.  Buck Converters conv
 
 ## Battery Life Planning
 <table>
-<tr><td>Component</td><td>Volts</td><td>Amps Tx + Display On</td><td>Amps Rx+Screen</td><td>Amps Rx Screen off</td></tr>
-<tr><td>Screen</td><td>3.3V</td><td>?</td><td>?</td><td>?</td><td>?</td></tr>
-
+<tr><td>Component</td><td>Volts</td><td>Amps Tx + Display On</td>
+                                          <td>Amps Rx+Screen</td><td>Amps Rx Screen off</td></tr>
+<tr><td>[[Display]]        </td><td>3.3V</td><td>?</td><td>?</td><td>?</td></tr>
+<tr><td>[[Transceiver]]    </td><td>3.3V</td><td>108mA</td><td>?</td><td>?</td></tr>
+<tr><td>[[Microcontroller]]</td><td>3.3V</td><td>?</td><td>?</td><td>?</td></tr>
 </table>
