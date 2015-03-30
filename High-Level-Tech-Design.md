@@ -9,6 +9,9 @@
 * Need to research cell phone size keyboard interfaces.
 
 ## Computer board, transmitter side
+* Long term, it will be a tiny [[Microcontroller]].
+* Short term, I'm using a Windows 8 laptop.
+
 ### Keyboard input interface
 * physical connections to board
 * data structures to store single message input
@@ -31,26 +34,25 @@ If using Raspberry Pi or Win8 laptop, a basic user interface could be creating .
 [[Technical Detail / Design|Transceiver]]
 
 ### Serial Input
-* Design and prototype physical serial connection
+* Prototype physical serial connection by connecting wires through breadboard.
 * Antenna board will power on transmitter, send, and power off in a second or two.
 
-### serial to analog converter?
-
 ### transmitter radio circuit
+* To start, I'm using a [[4463|Transceiver]]
+* Future designs could use any transceiver the builder wants.
 
 ### antenna
+* To start, my antenna is built in to the same tiny transceiver board.
+* For a 1 mile range, we'd need around a 2-4 inch long spiral antenna.
 
 ## Receiver radio board
-[[Technical Detail / Design|Transceiver]]
-### antenna
-### receiver radio circuit
-### power supply
-### analog to serial converter?
-### Serial output
-* Design and prototype physical serial connection
+* In my current implementation, this is the same as the transmitter board.  See [[Transceiver]].
 
 ## Receiver computer board
+* Using same [[Microcontroller]] as transmitter side or Windows 8 laptop during development.
+
 ### Serial input
+* [[SPI|Serial Peripheral Interface, SPI]] based
 * Design and prototype physical serial connection
 * Design simple serial message. 8N1?
 * Design Data structures to hold received message
@@ -58,7 +60,7 @@ If using Raspberry Pi or Win8 laptop, a basic user interface could be creating .
 * Test that calling method puts correct serial message on wire.
 
 ### database
-For now it's undefined where it will store the texts received for display.
+For now it's undefined where it will store the texts received for display.  Likely Visual Studio for windows 8.  Perhaps I'll use GCC to train for the [[microcontroller]] programming.
 
 If Raspberry Pi based, the Linux filesystem could be a temporary database.  An Incoming folder could store messages received by the antenna board and displayed with ls, dir, and type commands.
 
@@ -74,13 +76,13 @@ As serial input is received from the receiver antenna board, events need to be c
 * If using Arduino, may need dedicated memory for display.  RAM not EEPROM here.
 
 ### display interface
+* Consider [[SPI|Serial Peripheral Interface, SPI]] interface here.  Can I use two SPI, one for the transceiver and one for the display?
 * If using Raspberry Pi, can use HDMI or built in ribbon interface
-* If using Arduino, serial interface is most likely.
 
 ### screen
 * End goal is portable cell phone style texting.
 * 1.8 inch 160x128 pixel display is easily available for less than $5 <href>http://www.ebay.com/sch/i.html?_nkw=1.8+128+160</href>
-* Prototype with standard HDMI monitor from Raspberry Pi.
+* Prototype with Windows 8 laptop.
 
 ## Future Phases
 ### battery
