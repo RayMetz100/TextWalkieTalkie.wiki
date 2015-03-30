@@ -21,7 +21,7 @@
 If using Raspberry Pi or Win8 laptop, a basic user interface could be creating .txt files with echo Hello World>Outbox/TextMessage1.txt
 
 ### Serial output
-* Will use 4 wire [[Serial Peripheral Interface, SPI|SPI]] interface
+* Will use 4 wire [[SPI|Serial Peripheral Interface, SPI]] interface
 * Design and prototype physical serial connection
 * Design simple serial message. 8N1?
 * Create software method that reads from input data structures and creates serial message
