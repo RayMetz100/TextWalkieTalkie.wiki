@@ -11,4 +11,6 @@ For now, i'm using my laptop as cpu, screen, and keyboard.  Buck Converters conv
 <tr><td>[[Microcontroller]]</td><td>3.3V</td><td>  7mA</td><td> 7mA</td><td> 7mA</td></tr>
 </table>
 
-AA batteries give about 2000mAh.  Three AA batteries will last around 2 days with the receiver on and screen off or 
+AA batteries give about 2000mAh.  Three AA batteries will last around 2 days with the receiver on and screen off or longer with cheap rechargeable batteries.
+
+Need to research the voltage regulator that steps batteries down to 3.3V efficiently.
