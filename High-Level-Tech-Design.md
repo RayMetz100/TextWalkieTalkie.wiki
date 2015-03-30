@@ -4,9 +4,9 @@
 ## Keyboard
 ### Keyboard hardware
 * So far I haven't found a micro keyboard for less than $5.  Need help or more time.
-* Could use multi press like the old cell phone texting from the number pad.  Want to avoid that.
 * Maybe I can reuse keyboards from old cell phones?
 * Need to consider international keyboard availability or remapping by printing on keys.
+* Need to research cell phone size keyboard interfaces.
 
 ## Transmitter computer board
 ### Keyboard input interface
@@ -20,7 +20,8 @@
 ### basic user interface
 If using Raspberry Pi a basic user interface could be creating .txt files with echo Hello World>Outbox/TextMessage1.txt
 
-### Computer board, Serial output
+### Serial output
+* Will use 4 wire SPI interface
 * Design and prototype physical serial connection
 * Design simple serial message. 8N1?
 * Create software method that reads from input data structures and creates serial message
