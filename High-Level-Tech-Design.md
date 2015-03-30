@@ -80,8 +80,9 @@ As serial input is received from the receiver antenna board, events need to be c
 * If using Raspberry Pi, can use HDMI or built in ribbon interface
 
 ### screen
+* See [[Display]] page
 * End goal is portable cell phone style texting.
-* 1.8 inch 160x128 pixel display is easily available for less than $5 <href>http://www.ebay.com/sch/i.html?_nkw=1.8+128+160</href>
+* 1.8 inch 160x128 pixel display is easily available for less than $5.
 * Prototype with Windows 8 laptop.
 
 ## Future Phases
