@@ -1,3 +1,5 @@
+I thought this would work for interfacing to Transceiver, but [[Transceiver]] uses 4 wire SPI, not this Serial connection.
+
 I have one [FT232RL UART USB serial interface](http://www.ftdichip.com/Products/Cables/USBTTLSerial.htm) plugged into my laptop and the other end wired to a breadboard.  I have another coming in the mail.  They cost about $7 on eBay
 
 Tasks:
