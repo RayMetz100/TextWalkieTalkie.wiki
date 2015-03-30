@@ -1,0 +1,1 @@
+I'm a long ways off from programming a mini display, but I found the 1.8" model JD-T18003-T01 is about $5 on eBay and has fairly good [documentation](https://www.google.com/#q=JD-T18003-T01).
