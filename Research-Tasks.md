@@ -1,5 +1,5 @@
-### Easier Starting Tasks:
-* Purchase serial cables
+### Next Tasks:
+* Learn about SPI
 * Purchase radio design books
 * Purchase breadboards.  Verify amp capacity to support radio.
 * Create Visual studio project that interfaces with serial ports. 
