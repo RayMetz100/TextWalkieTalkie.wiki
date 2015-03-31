@@ -1,5 +1,5 @@
 ## Arm Cortex M0+
-The target microcontroller is an [ARM Cortex-M0+ Processor](http://arm.com/products/processors/cortex-m/cortex-m0plus.php)  I'm prototyping with two $13 [Freescale FRDM-KL25Z development boards](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-KL25Z).  The bare microcontroller chips run about $3 each.
+The target microcontroller is an [ARM Cortex-M0+ Processor](http://arm.com/products/processors/cortex-m/cortex-m0plus.php).  I'm prototyping with two $13 [Freescale FRDM-KL25Z development boards](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-KL25Z).  The bare microcontroller chips run about $3 each.
 
 I have a ton of learning to do before I can even blink a single LED with a board like this so I want to start with something simple, underpowered, but expandable.  I like the low power, cost, and tiny 32KB flash and 4KB memory footprint I can select.  The chip on this M0+ dev board supports up to 128KB flash and 16KB SRAM max.  M3/M4s CPUs can handle much more memory if needed and are still under $5.
 
