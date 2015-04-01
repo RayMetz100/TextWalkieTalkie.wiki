@@ -24,13 +24,13 @@ I'm using a [Freescale](http://www.freescale.com/) brand [[microcontroller]] and
 
 ### Kinetis Design Studio IDE
 [Freescale Kinetis Design Studio](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KDS_IDE) IDE
-includes Eclipse, GCC, and Processor Expert.  It's free as opposed to CodeWarrior.
+includes Eclipse, GCC, and Processor Expert.  It's a free, basic development tool with no code-size limitations as opposed to CodeWarrior. 
 
 ### Processor Expert
-[Processor Expert](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=BEAN_STORE_MAIN&tid=SWnT) is a C source code template with pre-written settings for the specific microcontroller you're writing for.  It's an Kinetis Design Studio(Eclipse) or CodeWarrior plug-in.
+[Processor Expert](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=BEAN_STORE_MAIN&tid=SWnT) is a free C source code template with pre-written settings for the specific microcontroller you're writing for.  It comes as a Kinetis Design Studio(Eclipse) plugin or CodeWarrior plug-in.
 
 ### Kinetis SDK
-http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KINETIS_SDK
+[Kinetis SDK](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KINETIS_SDK) is a free collection of Processor Expert, Drivers, Examples, etc.
 
 ### CodeWarrior
 http://www.freescale.com/webapp/sps/site/homepage.jsp?code=CW_HOME
