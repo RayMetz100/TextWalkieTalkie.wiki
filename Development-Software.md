@@ -4,10 +4,10 @@ Free.  [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/) c
 I plan to develop software to interface with SPI to the transceiver and check it in as open source here.
 
 ### Eclipse
-[Eclipse](https://eclipse.org/) is an open source IDE for C and other languages.  Look for [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/lunasr2) in the download section.
+[Eclipse](https://eclipse.org/) is an open source IDE for [C](http://en.wikipedia.org/wiki/C_(programming_language)) and other languages.  Look for [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/lunasr2) in the download section.
 
 ### GCC
-[GCC](https://gcc.gnu.org/) is a free C compiler that will be used to compile software for the [[microcontroller]]
+[GCC](https://gcc.gnu.org/) is a free C compiler that will be used to compile the [C](http://en.wikipedia.org/wiki/C_(programming_language)) source code into [machine code](http://en.wikipedia.org/wiki/Machine_code) compatible with the [[microcontroller]]
 
 ## Freescale Software
 I'm using a [Freescale](http://www.freescale.com/) brand [[microcontroller]] and development board.  These are their dev tools.
