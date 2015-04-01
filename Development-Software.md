@@ -22,6 +22,8 @@ I plan to develop software to interface with SPI to the transceiver and check it
 ## Freescale Software
 I'm using a [Freescale](http://www.freescale.com/) brand [[microcontroller]] and development board.  These are their dev tools.
 
+You can search any of these terms on [YouTube](http://www.youtube.com) to get an idea of what they look like.
+
 ### Kinetis Design Studio IDE
 [Freescale Kinetis Design Studio](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KDS_IDE) IDE
 includes Eclipse, GCC, and Processor Expert.  It's a free, basic development tool with no code-size limitations as opposed to CodeWarrior. 
