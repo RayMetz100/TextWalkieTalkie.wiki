@@ -13,6 +13,6 @@ Raspberry Pi 1 Model A+ costs $27.50 shipped with tax on eBay
 A newer ARM Cortex A5 processor costs about $20 each.
 
 ### Arduino
-Arduino Uno, ATmega328 only has 1KB of EEPROM storage.  A higher end ATmega2560 has 4KB of storage.  128KB of EEPROM memory can be added externally with something like AT24CM01 for around $3 each.
+Arduino is based on [Atmel AVR](http://en.wikipedia.org/wiki/Atmel_AVR).  Arduino Uno, ATmega328, has 1KB of EEPROM storage.  A higher end ATmega2560 has 4KB of storage.  128KB of EEPROM memory can be added externally with something like AT24CM01 for around $3 each.
 
 Coding a storage database, screen buffer, and keyboard input on Arduino will take a lot of time and maintenance.  For now I'm going to abandon Arduino as a platform.  They aren't any cheaper than M0+ chips so I don't think I'll use Arduino.
