@@ -16,5 +16,5 @@ The smallest reference I could find to Linux requires 4MB ram.  That's small, bu
 * [Wikipedia](http://en.wikipedia.org/wiki/MQX)
 
 ### Micrium RTOS, μC/OS-III
-* Around $5000 for FAA certified quality.  No Thanks.
+* Around $5000 for Avation certified quality.  No Thanks.
 * [micrium.com](http://micrium.com/) 
