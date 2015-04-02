@@ -7,7 +7,7 @@ The smallest reference I could find to Linux requires 4MB ram.  That's small, bu
 ### FreeRTOS
 * [freertos.org](http://www.freertos.org/)
 * [Wikipedia](http://en.wikipedia.org/wiki/FreeRTOS)
-I'll try this one first since the concepts can be ported to non-Freescale microcontrollers.
+* I'll try this one first since the concepts can be ported to non-Freescale microcontrollers.
 
 ### Freescale MQX
 * Looks to be free with Freescale chips and come with support for many of the chip features.  I want to avoid this one because it locks me into Freescale, but the ease of use is tempting.  I may evaluate it after I'm more familiar with FreeRTOS.
