@@ -1,5 +1,5 @@
 ## Real Time Operating System, RTOS
-The RTOS is the operating system that runs on the [[microntroller]].
+The RTOS is the operating system that runs on the [[microcontroller]].
 
 ### Memory Size
 The smallest reference I could find to Linux requires 4MB ram.  That's small, but RTOS can run in 4KB of ram.  It's common to see RTOS taking [less than 2KB of RAM](http://www.freertos.org/FAQMem.html#RAMUse) and installing on 10KB of ROM (ROM/EEPROM/Flash memory on a mircocontroller is equivalent to hard drive space on a PC)
