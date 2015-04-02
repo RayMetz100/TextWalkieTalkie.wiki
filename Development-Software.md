@@ -37,6 +37,6 @@ includes Eclipse, GCC, and Processor Expert.  It's a free, basic development too
 [Kinetis SDK](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KINETIS_SDK) is a free collection of Processor Expert, Drivers, Examples, etc.
 
 ### CodeWarrior
-[CodeWarrior](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=CW_HOME) is Freescale's deluxe development IDE.  It supports Kinetis and other Freescale chips.  The Basic Suite is $400 per year.  Special Edition with 64KB C source source code size limitation is free.  I installed "Special Edition: CodeWarrior for Microcontrollers 10.6 (Eclipse, Online) (REV 10.6)" but haven't used it yet.  I'm using KDS instead.
+[CodeWarrior](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=CW_HOME) is Freescale's deluxe development IDE.  It supports Kinetis and other Freescale chips.  The Basic Suite is $400 per year.  Special Edition with 64KB C source source code size limitation is free. See [comparison with KDS](http://mcuoneclipse.com/2014/09/28/comparing-codewarrior-with-kinetis-design-studio/). so I recommend using it over CodeWarrior.  I installed "Special Edition: CodeWarrior for Microcontrollers 10.6 (Eclipse, Online) (REV 10.6)" but haven't used it yet.  I'm using KDS instead.
 
 
