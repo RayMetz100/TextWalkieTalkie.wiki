@@ -24,6 +24,7 @@ Installing KDS was straight forward.  Learning C and C++ is moving along.  So fa
 
 The biggest hurdle now is getting debug software going that connects KDS to my KL25Z board for programming.  Making some notes here...
 * [OpenOCD](http://openocd.org/) is the protocol that hooks [GCC](https://gcc.gnu.org/) [GDB](http://www.gnu.org/software/gdb/) to [SWD link1](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug) [SWD link2](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
+* [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm) Allows a PC's USB port to connect to the microcontroller's SWD or JTAG pins.
 
 
 ### Processor Expert
