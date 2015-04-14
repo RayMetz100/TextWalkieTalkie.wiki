@@ -1,13 +1,3 @@
-# Laptop development
-C# code running on the laptop can be used in place of a [[microcontroller]] for development and testing or actual laptop to laptop transceiver use.
-
-### Visual Studio
-Free.  [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/) can be used instead of a [[microcontroller]] to send and receive messages to the [[transceiver]].
-
-The Windows 8 laptop is connected to the transceiver through a [[USB SPI|Serial-Peripheral-Interface,-SPI]] interface.
-
-I plan to develop software to interface with SPI to the transceiver and check it in as open source here.
-
 # Microcontroller development software.
 [C](http://en.wikipedia.org/wiki/C_(programming_language)) development
 
@@ -30,6 +20,11 @@ You can search any of these terms on [YouTube](http://www.youtube.com) to get an
 [Freescale Kinetis Design Studio](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=KDS_IDE) IDE
 includes Eclipse, GCC, and Processor Expert.  It's a free, basic development tool with no code-size limitations as opposed to CodeWarrior.  This tool is [newer than CodeWarrior](http://mcuoneclipse.com/2014/09/28/comparing-codewarrior-with-kinetis-design-studio/) so I recommend using it over CodeWarrior.  The community forum is [here](https://community.freescale.com/community/kinetis/kinetis-design-studio).
 
+Installing KDS was straight forward.  Learning C and C++ is moving along.  So far I'm familiar with how to build/compile and add Processor Expert components to my project.  I don't have a simple test blinking LED program working yet, but I'm getting closer.
+
+The biggest hurdle now is getting debug software going that connects KDS to my KL25Z board for programming.  Making some notes here:
+
+
 ### Processor Expert
 [Processor Expert](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=BEAN_STORE_MAIN&tid=SWnT) is a free C source code template with pre-written settings for the specific microcontroller you're writing for.  It comes as a Kinetis Design Studio(Eclipse) plugin or CodeWarrior plug-in.  It enables visual dropdown settings and templates to start your projects rather than editing/cutting/pasting config values manually.  It looks like each processor and build type has about 100 of config settings to choose from.  This is a big value-add and why designers choose Freescale over other ARM platforms.
 
@@ -38,5 +33,15 @@ includes Eclipse, GCC, and Processor Expert.  It's a free, basic development too
 
 ### CodeWarrior
 [CodeWarrior](http://www.freescale.com/webapp/sps/site/homepage.jsp?code=CW_HOME) is Freescale's deluxe development IDE.  It supports Kinetis and other Freescale chips.  The Basic Suite is $400 per year.  Special Edition with 64KB C source source code size limitation is free. See [comparison with KDS](http://mcuoneclipse.com/2014/09/28/comparing-codewarrior-with-kinetis-design-studio/). I installed "Special Edition: CodeWarrior for Microcontrollers 10.6 (Eclipse, Online) (REV 10.6)" but haven't used it yet.  I'm using KDS instead.
+
+# Laptop development
+C# code running on the laptop can be used in place of a [[microcontroller]] for development and testing or actual laptop to laptop transceiver use.
+
+### Visual Studio
+Free.  [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/) can be used instead of a [[microcontroller]] to send and receive messages to the [[transceiver]].
+
+The Windows 8 laptop is connected to the transceiver through a [[USB SPI|Serial-Peripheral-Interface,-SPI]] interface.
+
+I plan to develop software to interface with SPI to the transceiver and check it in as open source here.
 
 
