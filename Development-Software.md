@@ -22,7 +22,8 @@ includes Eclipse, GCC, and Processor Expert.  It's a free, basic development too
 
 Installing KDS was straight forward.  Learning C and C++ is moving along.  So far I'm familiar with how to build/compile and add Processor Expert components to my project.  I don't have a simple test blinking LED program working yet, but I'm getting closer.
 
-The biggest hurdle now is getting debug software going that connects KDS to my KL25Z board for programming.  Making some notes here:
+The biggest hurdle now is getting debug software going that connects KDS to my KL25Z board for programming.  Making some notes here...
+* [OpenOCD](http://openocd.org/) is the protocol that hooks [GCC](https://gcc.gnu.org/) [GDB](http://www.gnu.org/software/gdb/) to [SWD link1](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug) [SWD link2](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
 
 
 ### Processor Expert
