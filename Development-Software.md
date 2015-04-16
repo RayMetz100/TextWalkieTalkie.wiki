@@ -46,11 +46,11 @@ Source Code to Microcontroller Stack:
 </tr>
 <tr>
 <td>GCC</td>
-<td>Project menu, Build All command in KDS calls GCC behind the scenes.  Produces a </td>
+<td>Project menu, Build All command in KDS calls GCC behind the scenes.  Produces a .elf file</td>
 </tr>
 <tr>
 <td>.elf file</td>
-<td>hello  hello</td>
+<td>The compiled code we're trying to have written to the microcontroller.  Wikipedia link below</td>
 </tr>
 <tr>
 <td>GDB</td>
