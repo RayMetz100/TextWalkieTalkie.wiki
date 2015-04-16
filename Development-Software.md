@@ -50,7 +50,7 @@ Source Code to Microcontroller Stack:
 </tr>
 <tr>
 <td>.elf file</td>
-<td>[Wikipedia link](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)</td>
+<td>hello [Wikipedia link](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format) hello</td>
 </tr>
 <tr>
 <td>GDB</td>
