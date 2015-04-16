@@ -89,6 +89,7 @@ Physical adapters and drivers.
 * [OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA) [detail link](https://community.freescale.com/docs/DOC-100720) is a serial and debug adapter that is built into several Freescale evaluation boards.  It's Freescale's version of CMSIS-DAP and uses CMSIS-DAP drivers similar to KDS being Freescale's build of open source Eclipse.
 * [ARM mbed Windows serial port driver](http://developer.mbed.org/handbook/Windows-serial-configuration) Not sure if I need this, but giving it a try.
 * [.elf file](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)
+* [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
 
 
 # Laptop development
