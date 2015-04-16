@@ -36,13 +36,21 @@ Installing KDS was straight forward.  Learning C and C++ is moving along.  So fa
 Small microcontrollers with 1K or 2K of RAM don't have USB ports.  You can't hook your PC directly to them for programming.  Instead, they come with a SWD Debug Interface 
 The biggest hurdle now is getting debug software going that connects KDS to my KL25Z board for programming.
 
-Diagram:
+Source Code to Microcontroller Stack:
 <table>
 <tr>
-<td>C/C++ Source code</td>
+<td>KDS editor, based on Eclipse</td>
+</tr>
+<tr>
+<td>C/C++ Source code that you modify</td>
 </tr>
 <tr>
 <td>GCC</td>
+<td>Project menu, Build All command in KDS calls GCC behind the scenes.  Produces a </td>
+</tr>
+<tr>
+<td>.elf file</td>
+<td>[Wikipedia link](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)</td>
 </tr>
 <tr>
 <td>GDB</td>
@@ -52,6 +60,9 @@ Diagram:
 </tr>
 <tr>
 <td>CMSIS-DAP or OpenSDA drivers</td>
+</tr>
+<tr>
+<td>PC/laptop USB port</td>
 </tr>
 <tr>
 <td>USB cable</td>
@@ -66,7 +77,6 @@ Diagram:
 <td>microcontroller</td>
 </tr>
 </table>
-
 
 SWD, Serial Wire Debug, is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to [[SPI]], but are for communication with the microcontroller itself instead of external devices.  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microntroller.
 * [Wikipedia link](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
