@@ -71,14 +71,18 @@ Source Code to Microcontroller Stack:
 <td>CMSIS-DAP or OpenSDA hardware</td>
 </tr>
 <tr>
-<td>SWD</td>
+<td>SWD, Serial Wire Debug</td><td>SWD is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to but are for communication with the microcontroller itself instead of external devices</td>
 </tr>
 <tr>
 <td>microcontroller</td>
 </tr>
 </table>
 
-SWD, Serial Wire Debug, is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to [[SPI|Serial Peripheral Interface, SPI]], but are for communication with the microcontroller itself instead of external devices.  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microntroller.
+SWD, Serial Wire Debug, is .  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microcontroller.
+
+[[SPI|Serial Peripheral Interface, SPI]]
+
+
 * [Wikipedia link](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
 * [ARM link](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
 
@@ -86,10 +90,10 @@ SWD, Serial Wire Debug, is the lowest level physical interface used for programm
 
 Physical adapters and drivers.
 * [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm) Allows a PC's USB port to connect to the microcontroller's SWD or JTAG pins.
+* [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
 * [OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA) [detail link](https://community.freescale.com/docs/DOC-100720) is a serial and debug adapter that is built into several Freescale evaluation boards.  It's Freescale's version of CMSIS-DAP and uses CMSIS-DAP drivers similar to KDS being Freescale's build of open source Eclipse.
 * [ARM mbed Windows serial port driver](http://developer.mbed.org/handbook/Windows-serial-configuration) Not sure if I need this, but giving it a try.
 * [.elf file](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)
-* [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
 
 
 # Laptop development
