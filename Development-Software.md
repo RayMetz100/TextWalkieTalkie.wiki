@@ -78,7 +78,7 @@ Source Code to Microcontroller Stack:
 </tr>
 </table>
 
-SWD, Serial Wire Debug, is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to [[SPI]], but are for communication with the microcontroller itself instead of external devices.  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microntroller.
+SWD, Serial Wire Debug, is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to [[SPI|Serial Peripheral Interface, SPI]], but are for communication with the microcontroller itself instead of external devices.  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microntroller.
 * [Wikipedia link](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
 * [ARM link](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
 
