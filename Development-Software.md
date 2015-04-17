@@ -40,9 +40,11 @@ Source Code to Microcontroller Stack:
 <table>
 <tr>
 <td>KDS editor, based on Eclipse</td>
+<td></td>
 </tr>
 <tr>
 <td>C/C++ Source code that you modify</td>
+<td></td>
 </tr>
 <tr>
 <td>GCC</td>
@@ -54,46 +56,46 @@ Source Code to Microcontroller Stack:
 </tr>
 <tr>
 <td>GDB</td>
+<td></td>
 </tr>
 <tr>
 <td>OpenOCD</td>
+<td>Open On-Chip Debugger is the protocol that hooks GDB to the OpenSDA CMSIS-DAP drivers</td>
 </tr>
 <tr>
 <td>CMSIS-DAP or OpenSDA drivers</td>
+<td>This software talks to your PC or laptop's USB port.  CMSIS-DAP is the standard, OpenSDA is Freescale's implementation of it.  PEmicro wrote and sold OpenSDA to Freescale</td>
 </tr>
 <tr>
-<td>PC/laptop USB port</td>
-</tr>
-<tr>
-<td>USB cable</td>
+<td>USB</td>
+<td>Your PC/laptop USB port and cable is the physical interface that CMSIS-DAP or OpenSDA protocol flows over</td>
 </tr>
 <tr>
 <td>CMSIS-DAP or OpenSDA hardware</td>
+<td>CMSIS-DAP is the standard, OpenSDA is Freescale's implementation of it</td>
 </tr>
 <tr>
-<td>SWD, Serial Wire Debug</td><td>SWD is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to but are for communication with the microcontroller itself instead of external devices</td>
+<td>SWD</td>
+<td>SWD, Serial Wire Debug, is the lowest level physical interface used for programming a microcontroller.  It consists of two pins on the microcontroller, SWD_CLK the clock, and SWD_DIO data input/out.  The two pins work similar to but are for communication with the microcontroller itself instead of external devices</td>
 </tr>
 <tr>
 <td>microcontroller</td>
+<td>The thing we're trying to save our program to.  Program is write anf forget.  Debug means the programming software stays attached and monitors and controls what's running on the microcontroller.</td>
 </tr>
 </table>
 
-SWD, Serial Wire Debug, is .  The problem is you can't hook your PCs USB port directly to any wires on a microcontroller to program it.  For that, you need a physical USB to SWD converter like CMSIS-DAP or OpenSDA below.  These also come with PC software USB drivers.  Finally, we use GDB and OpenOCD to connect and write the program or debug the microcontroller.
-
-[[SPI|Serial Peripheral Interface, SPI]]
-
-
+* [[SPI|Serial Peripheral Interface, SPI]]
 * [Wikipedia link](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
 * [ARM link](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
-
-* [OpenOCD](http://openocd.org/), Open On-Chip Debugger, is the protocol that hooks [GCC](https://gcc.gnu.org/) [GDB](http://www.gnu.org/software/gdb/) to SWD
-
-Physical adapters and drivers.
-* [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm) Allows a PC's USB port to connect to the microcontroller's SWD or JTAG pins.
+* [OpenOCD](http://openocd.org/)
+* [GCC](https://gcc.gnu.org/)
+* [GDB](http://www.gnu.org/software/gdb/)
+* [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm)
 * [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
-* [OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA) [detail link](https://community.freescale.com/docs/DOC-100720) is a serial and debug adapter that is built into several Freescale evaluation boards.  It's Freescale's version of CMSIS-DAP and uses CMSIS-DAP drivers similar to KDS being Freescale's build of open source Eclipse.
-* [ARM mbed Windows serial port driver](http://developer.mbed.org/handbook/Windows-serial-configuration) Not sure if I need this, but giving it a try.
+* [OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA)
+* [OpenSDA](https://community.freescale.com/docs/DOC-100720) 
 * [.elf file](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)
+* [ARM mbed Windows serial port driver](http://developer.mbed.org/handbook/Windows-serial-configuration) I don't think I need this, but saving the link, just in case
 
 
 # Laptop development
