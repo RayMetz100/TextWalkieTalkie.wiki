@@ -84,18 +84,19 @@ Source Code to Microcontroller Stack:
 </tr>
 </table>
 
-* [[SPI|Serial Peripheral Interface, SPI]]
-* [Wikipedia link](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
-* [ARM link](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
-* [OpenOCD](http://openocd.org/)
+I can't figure out how to put links in the table above so here they are ordered:
 * [GCC](https://gcc.gnu.org/)
+* [.elf file](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)
 * [GDB](http://www.gnu.org/software/gdb/)
-* [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm)
-* [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
+* [OpenOCD](http://openocd.org/)
 * [OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA)
 * [OpenSDA](https://community.freescale.com/docs/DOC-100720) 
-* [.elf file](http://en.wikipedia.org/wiki/Executable_and_Linkable_Format)
+* [PEmicro OpenSDA](http://www.pemicro.com/opensda/)  One of the Debug options available in KDS
+* [CMSIS-DAP](http://www.keil.com/support/man/docs/dapdebug/dapdebug_introduction.htm)
+* [SWD](http://en.wikipedia.org/wiki/Joint_Test_Action_Group#Serial_Wire_Debug)
+* [ARM link](http://arm.com/products/system-ip/debug-trace/coresight-soc-components/serial-wire-debug.php)
 * [ARM mbed Windows serial port driver](http://developer.mbed.org/handbook/Windows-serial-configuration) I don't think I need this, but saving the link, just in case
+* [[SPI|Serial Peripheral Interface, SPI]]
 
 
 # Laptop development
