@@ -2,9 +2,10 @@ OpenSDA is one way to save microcontroller programs and make a debug connection 
 
 ## OpenSDA Software
 I've found three flavors of OpenSDA
-* [Segger OpenSDA](https://www.segger.com/opensda.html)
-* [P&E OpenSDA](http://www.pemicro.com/opensda/)
-* 
+### [CMSIS-DAP OpenSDA](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=OPENSDA)
+Base Freescale OpenSDA firmware app.
+### [Segger OpenSDA](https://www.segger.com/opensda.html)
+### [P&E OpenSDA](http://www.pemicro.com/opensda/)
 
 ## Debug Probes
 Hardware debug probes are a faster, easier, and more expensive alternative to OpenSDA.  With these, you don't need OpenSDA at all, and they are compatible with non-Freedom, non-ARM microcontrollers.
