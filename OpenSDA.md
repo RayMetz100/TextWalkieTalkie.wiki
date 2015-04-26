@@ -1,4 +1,4 @@
-OpenSDA is Freescale's built-in debug probe.  Through software, it emulates more expensive P&E, J-Link, or CMSIS-DAP interfaces.
+OpenSDA is Freescale's built-in USB debug probe.  Through software, it emulates more expensive P&E, J-Link, or CMSIS-DAP interfaces.
 
 OpenSDA BOOTLOADER is the first thing you want to install/upgrade.  My board came with v1.09 and I upgraded to v1.11.
 
