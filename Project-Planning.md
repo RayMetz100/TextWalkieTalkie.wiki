@@ -3,7 +3,7 @@ Team Members: Ray Metz, an hour before work a few days a week.
 <br />Cash: ~$100 per month.  Balance $50
 ###Hardware:
 * 3x Si4463 transceiver on board with antenna, $4 ea.
-* 4x Freescale FRSM-KL25Z ARM microcontroller development board, $13 ea.
+* 4x Freescale FRSM-KL25Z ARM microcontroller development boards, $13 ea.
 * 1x 1.8 inch color LCD display, $3 ea.
 * I can't find a tiny blackberry sized keyboard for any price yet.  Bigger touch screen may be cheaper.
 
