@@ -1,12 +1,12 @@
-### Resources
-Team Members: Ray Metz, an hour before work a few days a week.Cash: ~$100 per month.  Balance $50
-Hardware:
+## Resources
+Team Members: Ray Metz, an hour before work a few days a week.Cash: ~$100 per month.  <br /> Balance $50
+###Hardware:
 * 3x Si4463 transceiver on board with antenna, $4 ea.
 * 4x Freescale FRSM-KL25Z ARM microcontroller development board, $13 ea.
 * 1x 1.8 inch color LCD display, $3 ea.
 * I can't find a tiny blackberry sized keyboard for any price yet.  Bigger touch screen may be cheaper.
 
-### Project Plan
+## Project Plan
 1. Practice blinking LEDs on development board.  Design timer/wait functions.
 1. Practice using SPI interface from ARM microcontroller to 4463 transceiver boards.  Read status, set configuration bits.
 1. Write "hello world" message to memory in ARM microcontroller.
@@ -20,5 +20,5 @@ Hardware:
 1. Packaging and Costing.<br />-Standardize instructions components so it can be built in the field from readily available parts.<br />-Standardize case or case instructions.<br />-Consider reliability for non-Geek users.
 1. Production.<br />-Time someone buying components and making one.
 
-### Timeline
+## Timeline
 None.  Hopefully a great hardware/software developer will take interest in the project and finish it in a night.  Ray Metz would be lucky to finish at all, even if he works it weekly for a year.
