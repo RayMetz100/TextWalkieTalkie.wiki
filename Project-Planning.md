@@ -28,4 +28,4 @@ None.  Hopefully a great hardware/software developer will take interest in the p
 * 2015 April, Have debug/programming interface from laptop to Freescale Development board working, wrote and ran first program from the board, lighting colored LEDs.
 * 2015 April, install Freescale KDS C development environment to laptop.  USB programming interface
 * 2015 March, Purchase Si4463 transceiver on board with antennas, LCD display, Freescale ARM Development boards.
-* 2015 February, Created GitHub site and Wiki for documentation.
+* 2015 February, Formed Idea, Created GitHub site and Wiki for documentation.
