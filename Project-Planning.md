@@ -1,5 +1,6 @@
 ## Resources
-Team Members: Ray Metz, an hour before work a few days a week.Cash: ~$100 per month.  <br /> Balance $50
+Team Members: Ray Metz, an hour before work a few days a week.
+<br />Cash: ~$100 per month.  Balance $50
 ###Hardware:
 * 3x Si4463 transceiver on board with antenna, $4 ea.
 * 4x Freescale FRSM-KL25Z ARM microcontroller development board, $13 ea.
