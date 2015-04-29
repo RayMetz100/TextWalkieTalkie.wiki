@@ -23,3 +23,8 @@ Team Members: Ray Metz, an hour before work a few days a week.
 
 ## Timeline
 None.  Hopefully a great hardware/software developer will take interest in the project and finish it in a night.  Ray Metz would be lucky to finish at all, even if he works it weekly for a year.
+
+## Completed Tasks
+2. 
+1. 2015 March, Purchase Si4463 transceiver on board with antennas, LCD display, Freescale ARM Development boards.
+1. Created GitHub site and Wiki for documentation.
