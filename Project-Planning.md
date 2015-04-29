@@ -25,7 +25,7 @@ Team Members: Ray Metz, an hour before work a few days a week.
 None.  Hopefully a great hardware/software developer will take interest in the project and finish it in a night.  Ray Metz would be lucky to finish at all, even if he works it weekly for a year.
 
 ## Completed Tasks
-1. 2015 May, Have debug/programming interface from laptop to Freescale Development board working, wrote and ran first program from the board, lighting colored LEDs.
+1. 2015 April, Have debug/programming interface from laptop to Freescale Development board working, wrote and ran first program from the board, lighting colored LEDs.
 1. 2015 April, install Freescale KDS C development environment to laptop.  USB programming interface
 1. 2015 March, Purchase Si4463 transceiver on board with antennas, LCD display, Freescale ARM Development boards.
 1. 2015 February, Created GitHub site and Wiki for documentation.
