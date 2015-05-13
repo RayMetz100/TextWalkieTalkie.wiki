@@ -9,6 +9,11 @@ Team Members: Ray Metz, an hour before work a few days a week.
 * 1x 1.8 inch color LCD display, $3 ea.
 * I can't find a tiny blackberry sized keyboard for any price yet.  Bigger touch screen may be cheaper.
 
+## Favorite books and web sites
+* Introduction to ARM Cortex-M Microcontrollers, Embedded Systems, by Jonathan W. Valvano.
+* Practical UML Statecharts in C/C++, Second Edition: Event-Driven Programming for Embedded Systems, Miro M. Samek
+* http://www.state-machine.com
+
 ## Project Backlog
 1. Practice blinking multiple LEDs on breadboard from ARM development board microcontroller GPIO pins.
 1. Practice using button and switch input from microcontroller GPIO pins.
