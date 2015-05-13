@@ -8,7 +8,9 @@ Team Members: Ray Metz, an hour before work a few days a week.
 * I can't find a tiny blackberry sized keyboard for any price yet.  Bigger touch screen may be cheaper.
 
 ## Project Backlog
-1. Practice blinking LEDs on development board.  Design timer/wait functions.
+1. Practice blinking LEDs on development board with multiple GPIO pins from microcontroller.
+1. Study QP/C and state computing.  Practice with LEDs.
+1. Design timer/wait functions for SPI Interface to 4463 testing.
 1. Practice using SPI interface from ARM microcontroller to 4463 transceiver boards.  Read status, set configuration bits.
 1. Write "hello world" message to memory in ARM microcontroller.
 1. Send test message into thin air.  Set to repeat each second.
@@ -24,6 +26,7 @@ Team Members: Ray Metz, an hour before work a few days a week.
 None.  Hopefully a great hardware/software developer will take interest in the project and finish it in a night.  Ray Metz would be lucky to finish at all, even if he works it weekly for a year.
 
 ## Completed Tasks
+* 2015 May, Installed Kiel Workbench Lite and love it.  No more Eclipse+GCC for me.  Bought TI and ST brand ARM development boards.  Merged QP/C code from www.state-machine.com into my Kiel workbench project.  Merged the qpc blink demo program onto ST board config files and got it blinking with qpc.  Ordered old 2002 Practical Statecharts book for $8 shipped.
 * 2015 April, Have debug/programming interface from laptop to Freescale Development board working, wrote and ran first program from the board, lighting colored LEDs.
 * 2015 April, install Freescale KDS C development environment to laptop.  USB programming interface
 * 2015 March, Purchase Si4463 transceiver on board with antennas, LCD display, Freescale ARM Development boards.
