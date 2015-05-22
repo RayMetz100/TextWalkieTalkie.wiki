@@ -31,10 +31,10 @@ Team Members: Ray Metz, an hour before work a few days a week.
 1. Production.<br />-Time someone buying components and making one.
 
 ## Timeline
-None.  Maybe another great hardware/software developer will take interest in the project and finish it in a night.  I, Ray Metz, will be lucky to finish at all, even if I work at it weekly for a year.
+None.  The best estimate is to gauge my work so far and extrapolate from there.  Any help is welcome
 
 ## Completed Tasks
-* 2015 May, Installed Kiel Workbench Lite and love it.  No more Eclipse+GCC for me.  Bought TI and ST brand ARM development boards.  Merged QP/C code from www.state-machine.com into my Kiel workbench project.  Merged the qpc blink demo program onto ST board config files and got it blinking with qpc.  Ordered old 2002 Practical Statecharts book for $6 shipped.
+* 2015 May, Installed Kiel Workbench Lite and love it.  No more Eclipse+GCC for me.  Bought TI and ST brand ARM development boards.  Merged QP/C code from www.state-machine.com into my Kiel workbench project.  Merged the qpc blink demo program onto ST board config files and got it blinking with qpc.  Studying state-machine.com, Miro M. Samek.  Got GPIO digital inputs working with customized qpc blink code.
 * 2015 April, Have debug/programming interface from laptop to Freescale Development board working, wrote and ran first program from the board, lighting colored LEDs.
 * 2015 April, install Freescale KDS C development environment to laptop.  USB programming interface
 * 2015 March, Purchase Si4463 transceiver on board with antennas, LCD display, Freescale ARM Development boards.
