@@ -15,10 +15,8 @@ Team Members: Ray Metz, an hour before work a few days a week.
 * http://www.state-machine.com
 
 ## Project Backlog
-1. Practice blinking multiple LEDs on breadboard from ARM development board microcontroller GPIO pins.
-1. Practice using button and switch input from microcontroller GPIO pins.
 1. Study QP/C and state computing.  Practice coding and changing to different software states using multiple LEDs and buttons.
-1. Design timer/wait functions for SPI Interface to 4463 testing.
+1. Design UML state diagram for testing the SPI Interface and 4463 commands.
 1. Practice using SPI interface from ARM microcontroller to 4463 transceiver boards.  Read status, set configuration bits.
 1. Write "hello world" message with 4463 packet wrapper to memory in ARM microcontroller.
 1. Send test message into thin air.  Set to repeat each second and then with button.
