@@ -1,6 +1,6 @@
 <table>
 <tr><td>	<b>IC Manufacturer</b>	</td><td>	<b>IC Model(s)</b>	</td><td>	<b>Board Make</b>	</td><td>	<b>Board Model</b>	</td><td>	<b>Notes</b>	</td></tr>
-<tr><td>	[SEMTECH](http://www.semtech.com)	</td><td>	SX1276	</td><td>	[MODTRONIX](http://www.modtronix.com)	</td><td>	inAir9B $16	</td><td>	LoRa, 2-15km range	</td></tr>
+<tr><td>	http://www.semtech.com	</td><td>	SX1276	</td><td>	http://www.modtronix.com	</td><td>	inAir9B $16	</td><td>	LoRa, 2-15km range	</td></tr>
 </table>
 
 The Transceiver IC is a tiny 20 pin chip that accepts [SPI](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) serial input/output from our [[microcontroller]] and has a high sensitivity input and high current output to the antenna network.
