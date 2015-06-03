@@ -1,5 +1,5 @@
 <table>
-<tr><td>	<b>IC(s)</b>	</td><td>	<b>Board</b>	</td><td>	<b>Notes</b>	</td></tr>
+<tr><td>	<b>IC</b>	</td><td>	<b>Board</b>	</td><td>	<b>Notes</b>	</td></tr>
 <tr><td>	semtech.com, SX1276, $9	</td><td>	modtronix.com, inAir9B, $16	</td><td>	LoRa, 2-15km range	</td></tr>
 <tr><td>	silabs.com, SI4463, $3	</td><td>	eBay, SI4463, $4	</td><td>	great IC.  Unknown quality board	</td></tr>
 <tr><td>	ti.com, CC1101, $4	</td><td>	anaren.com, AIR 915MHz, $35	</td><td>	too short range?	</td></tr>
