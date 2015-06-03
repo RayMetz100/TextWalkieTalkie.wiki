@@ -1,6 +1,8 @@
 <table>
-<tr><td>	<b>IC Manufacturer</b>	</td><td>	<b>IC Model(s)</b>	</td><td>	<b>Board Make</b>	</td><td>	<b>Board Model</b>	</td><td>	<b>Notes</b>	</td></tr>
+<tr><td>	IC Manufacturer	</td><td>	IC Model(s)	</td><td>	Board Make	</td><td>	Board Model	</td><td>	Notes	</td></tr>
 <tr><td>	semtech.com	</td><td>	SX1276, $9	</td><td>	modtronix.com	</td><td>	inAir9B, $16	</td><td>	LoRa, 2-15km range	</td></tr>
+<tr><td>	silabs.com	</td><td>	SI4463, $3	</td><td>	eBay	</td><td>	SI4463, $4	</td><td>	great IC.  Unknown quality board	</td></tr>
+<tr><td>	ti.com	</td><td>	CC1101, $4	</td><td>	anaren.com	</td><td>	AIR 915MHz, $35	</td><td>	too short range?	</td></tr>
 </table>
 
 The Transceiver IC is a tiny 20 pin chip that accepts [SPI](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) serial input/output from our [[microcontroller]] and has a high sensitivity input and high current output to the antenna network.
