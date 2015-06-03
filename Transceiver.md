@@ -1,3 +1,8 @@
+<table>
+<tr><td>	a	</td><td>	b	</td></tr>
+<tr><td>	c	</td><td>	d	</td></tr>
+</table>
+
 The Transceiver IC is a tiny 20 pin chip that accepts [SPI](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) serial input/output from our [[microcontroller]] and has a high sensitivity input and high current output to the antenna network.
 
 Rather than buying expensive development boards from the manufacturer, I purchased cheap [$4 dev boards on eBay](http://www.ebay.com/sch/i.html?_nkw=si4463).  I have three SI4463 boards now and I'm not sure how to test if they work yet.  Mine has 10 tiny 0.05" pitch pins and I'm not sure I'm good enough to solder wires to them.  Looking for a converter board or breadboard to plug it into.
